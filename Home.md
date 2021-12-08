@@ -1,4 +1,4 @@
-# Team Ocean's Recipe Manager Wiki
+# 🌊 Team Ocean's Recipe Manager Wiki
 
 -   Visit our [team page](Team) for more details about our team!
 
