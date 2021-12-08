@@ -1,22 +1,6 @@
 # Team Ocean's Recipe Manager Wiki
 
--   Visit our [team page](admin/team.md) for more details about our team!
-
-## 📁 File Structure
-
--   `/.github/workflows`: GitHub Actions workflows
--   `/.vscode/settings.json`: Project-wide configurations for VS Code
--   `/admin`: Administrative material
-    -   `/admin/branding`: Branding materials (logos, color schemes, etc.)
-    -   `/admin/meetings`: Meeting minutes (notes)
-    -   `/admin/misc`: Miscellaneous material like team rules
-    -   `/admin/videos`: Videos (team intro, team status, etc.)
--   `/source`: Source code
-    -   `/source/public`: Client-side code that will be accessible by the public
--   `/specs`: Project specs
-    -   `/specs/adrs`: Architectural Decision Records
-    -   `/specs/brainstorm`: Brainstorming artifacts
-    -   `/specs/pitch`: Pitch deck & other artifacts
+-   Visit our [team page](team.md) for more details about our team!
 
 ## 💡 Summary/Abstract
 
@@ -35,7 +19,7 @@ performing CRUD operations on recipes.
 
 ## 📝 Documentation
 
--   [Source code guidelines](/source/README.md)
+-   [Source code guidelines](source.md)
 
 ### 💻 Tech Stack
 
