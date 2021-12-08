@@ -17,11 +17,6 @@ ingredients & steps while cooking, tracking necessary
 ingredients for recipes in a grocery list, and easily
 performing CRUD operations on recipes.
 
-## 📝 Documentation
-
--   [Development Guidelines](Development-Guidelines)
--   [JSDoc: util.js](JSDoc:-util.js)
-
 ### 💻 Tech Stack
 
 -   Static HTML
