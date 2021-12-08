@@ -1,6 +1,6 @@
 # Team Ocean's Recipe Manager Wiki
 
--   Visit our [team page](team.md) for more details about our team!
+-   Visit our [team page](Team) for more details about our team!
 
 ## 💡 Summary/Abstract
 
@@ -19,7 +19,8 @@ performing CRUD operations on recipes.
 
 ## 📝 Documentation
 
--   [Source code guidelines](source.md)
+-   [Development Guidelines](Development-Guidelines)
+-   [JSDoc: util.js](JSDoc:-util.js)
 
 ### 💻 Tech Stack
 
