@@ -19,9 +19,6 @@ like &#39;delicious.com.au&#39; to specify a preset recipe.</p>
 <dt><a href="#TIME_FIELDS">TIME_FIELDS</a></dt>
 <dd><p>[&#39;prepTime&#39;, &#39;cookTime&#39;, &#39;totalTime&#39;]</p>
 </dd>
-<dt><a href="#CALORIE_NINJAS_MAP">CALORIE_NINJAS_MAP</a></dt>
-<dd><p>{&#39;CalorieNinjas Name&#39;: &#39;JSON Name&#39;}</p>
-</dd>
 <dt><a href="#recipeDiv">recipeDiv</a></dt>
 <dd><p>Container with recipe data elements.</p>
 </dd>
@@ -38,6 +35,9 @@ like &#39;delicious.com.au&#39; to specify a preset recipe.</p>
 </dd>
 <dt><a href="#deleteCornerBtns">deleteCornerBtns(btnIds)</a></dt>
 <dd><p>Deletes specified corner buttons.</p>
+</dd>
+<dt><a href="#activateBookmarkBtn">activateBookmarkBtn()</a></dt>
+<dd><p>&quot;Bookmark recipe&quot; button logic.</p>
 </dd>
 <dt><a href="#activateAddBtn">activateAddBtn()</a></dt>
 <dd><p>&quot;Add recipe&quot; button logic.</p>
@@ -98,12 +98,6 @@ Populate LD-JSON in the document head.
 ['prepTime', 'cookTime', 'totalTime']
 
 **Kind**: global constant  
-<a name="CALORIE_NINJAS_MAP"></a>
-
-## CALORIE\_NINJAS\_MAP
-{'CalorieNinjas Name': 'JSON Name'}
-
-**Kind**: global constant  
 <a name="recipeDiv"></a>
 
 ## recipeDiv
@@ -131,8 +125,14 @@ Deletes specified corner buttons.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| btnIds | <code>Array.&lt;string&gt;</code> | IDs of buttons to delete. {'addBtn', 'editBtn', 'deleteBtn'} |
+| btnIds | <code>Array.&lt;string&gt;</code> | IDs of buttons to delete. {'bookmarkBtn','addBtn', 'editBtn', 'deleteBtn'} |
 
+<a name="activateBookmarkBtn"></a>
+
+## activateBookmarkBtn()
+"Bookmark recipe" button logic.
+
+**Kind**: global function  
 <a name="activateAddBtn"></a>
 
 ## activateAddBtn()
